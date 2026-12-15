@@ -1,0 +1,13 @@
+*.csv
+*.xlsx
+*.xls
+*.joblib
+*.pkl
+*.cbm
+*.npz
+*.parquet
+private/
+__pycache__/
+.venv/
+Results/
+Paper/
