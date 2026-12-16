@@ -11,10 +11,10 @@ def table(cap, cols, head, rows, note=''):
 
 A(r'''\documentclass[10pt,a4paper]{article}
 \usepackage[T1]{fontenc}\usepackage[margin=2cm]{geometry}\usepackage{caption}\captionsetup{skip=4pt}\usepackage{graphicx}\usepackage{booktabs,longtable,float,array,amsmath,adjustbox}
-\usepackage[pdfauthor={Omar Nabulsi},pdftitle={Supplement: STRYKE-AI},hidelinks]{hyperref}
+\usepackage[pdfauthor={Omar F. Nabulsi},pdftitle={Supplement: STRYKE-AI},hidelinks]{hyperref}
 \renewcommand{\thefigure}{S\arabic{figure}}\renewcommand{\thetable}{S\arabic{table}}\renewcommand{\thesection}{S\arabic{section}}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\tabcolsep}{4pt}
 \begin{document}
-\begin{center}{\Large\bfseries Supplement}\\[4pt]{\large STRYKE-AI: Stroke Mortality Prediction in a Predominantly Young Adult Cohort with Limited Clinical Data}\\[4pt]Omar Nabulsi, Hamza Luai, Mahaz Khan, Sohail Abbas, Manar Abu Talib, Manar Abusirdaneh, Hiba Jawdat Barqawi, Eman Abu-Gharbieh\end{center}
+\begin{center}{\Large\bfseries Supplement}\\[4pt]{\large STRYKE-AI: Stroke Mortality Prediction in a Predominantly Young Adult Cohort with Limited Clinical Data}\\[4pt]Omar F. Nabulsi, Hamza Luai, Mahaz Khan, Sohail Abbas, Manar Abu Talib, Manar Abusirdaneh, Hiba Jawdat Barqawi, Eman Abu-Gharbieh\end{center}
 All results are totals or averages. No patient-level data are included. Intervals are 95\% intervals.
 
 ''')

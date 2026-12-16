@@ -2,7 +2,7 @@
 
 **Research prototype. Not for clinical use. It gives no treatment advice.**
 
-Code for the paper "STRYKE-AI: Stroke Mortality Prediction in a Predominantly Young Adult Cohort with Limited Clinical Data" by Omar Nabulsi, Hamza Luai, Mahaz Khan, Sohail Abbas, Manar Abu Talib, Manar Abusirdaneh, Hiba Jawdat Barqawi and Eman Abu-Gharbieh.
+Code for the paper "STRYKE-AI: Stroke Mortality Prediction in a Predominantly Young Adult Cohort with Limited Clinical Data" by Omar F. Nabulsi, Hamza Luai, Mahaz Khan, Sohail Abbas, Manar Abu Talib, Manar Abusirdaneh, Hiba Jawdat Barqawi and Eman Abu-Gharbieh.
 
 ## What we found
 - The data are the published stroke cohort of mostly young adults from one hospital (Siddiq et al., PLoS One 2026): 417 patients, 52 deaths in hospital. Age was not used in the main models, because the recorded ages do not agree with the source study (see the supplement).
