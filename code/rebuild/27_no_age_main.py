@@ -118,7 +118,7 @@ def report(coh, B=1000):
     O = {'n': n, 'deaths': int(y.sum()), 'observed': float(y.mean()), 'models': {k: {q: {'est': float(pt[k][q]), 'ci': ci([b[k][q] for b in bs])} for q in pt[k]} for k in names}}
     ref = 'ridge_core'; others = [k for k in names if k != ref]
     D = np.array([[b[k]['auc']-b[ref]['auc'] for k in others] for b in bs]); d0 = np.array([pt[k]['auc']-pt[ref]['auc'] for k in others]); se = D.std(0, ddof=1)
-    cmax = float(np.percentile(np.max(np.abs(D-d0)/se, 1), 95)); cor = np.sqrt(1/10+np.mean([len(b)/len(a) for _, _, a, b in S])); q = T.ppf(.975, 49)
+    cmax = float(np.percentile(np.max(np.abs(D-d0)/se, 1), 95)); cor = np.sqrt(1/50+np.mean([len(b)/len(a) for _, _, a, b in S])); q = T.ppf(.975, 49)
     O['simultaneous_factor'] = cmax; O['n_comparisons'] = len(others); O['gain'] = {}
     for j, k in enumerate(others):
         dd = np.array([auc(y[b], P[k][r, b])-auc(y[b], P[ref][r, b]) for r, _, _, b in S]); h = q*dd.std(ddof=1)*cor
